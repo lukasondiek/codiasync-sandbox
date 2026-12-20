@@ -1,0 +1,8 @@
+{
+  "name": "codiasync-sandbox",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "node index.js",
+    "test": "echo \"No tests yet\""
+  }
+}
